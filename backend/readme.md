@@ -246,3 +246,7 @@ Phase 6
 * Role-Based Access (Admin/User)
 
 Agar tum is project ko **khud samajhkar** complete kar lete ho, to web development ke **70–80% practical backend concepts** kaafi strong ho jayenge. Uske baad frontend connect karna aur deployment karna comparatively bahut easy lagega.
+
+
+
+https://chatgpt.com/share/6a635e59-586c-83ee-ad31-94234f8934ee
